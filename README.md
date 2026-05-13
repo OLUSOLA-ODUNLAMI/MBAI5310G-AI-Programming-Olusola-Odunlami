@@ -15,9 +15,45 @@ This repository contains my weekly applied coding tasks and final project for MB
 evaluation, GitHub-based documentation, and responsible AI reflection.
 
 ## Repository Structure
-- assignments/: weekly applied tasks
-- final_project/: final project notebook, paper, outputs, and documentation
-- resources/: optional notes or supporting resources
+
+- `assignments/`: weekly applied tasks
+- `final_project/`: final project notebook, paper, outputs, and documentation
+- `resources/`: optional notes or supporting resources
+
+### Folder Structure
+
+```text
+MBAI5310G-AI-Programming-Olusola-Odunlami/
+│
+├── README.md
+│
+├── assignments/
+│   ├── week-01/
+│   │   ├── README.md
+│   │   ├── week01_notebook.ipynb
+│   │   ├── outputs/
+│   │   └── data_description.md
+│   │
+│   ├── week-02/
+│   │   ├── README.md
+│   │   ├── week02_notebook.ipynb
+│   │   ├── outputs/
+│   │   └── data_description.md
+│   │
+│   └── week-03/
+│       └── ...
+│
+├── final_project/
+│   ├── README.md
+│   ├── final_project_notebook.ipynb
+│   ├── paper/
+│   ├── outputs/
+│   ├── figures/
+│   └── data_description.md
+│
+└── resources/
+    └── optional_notes.md
+```
 
 ## Tools Used
 - Python
@@ -28,6 +64,6 @@ evaluation, GitHub-based documentation, and responsible AI reflection.
 - Other libraries as needed
 
 ## Responsible AI Note
-All work in this repository is for educational purposes. I will not upload confidential,
-private, sensitive, copyrighted, or restricted datasets. When using AI tools for
-support, I will disclose how they were used and verify the final work.
+All work in this repository is for educational purposes. I will not upload confidential, private, sensitive, copyrighted, or restricted datasets. When using AI tools for support, I will disclose how they were used and verify the final work.
+
+
