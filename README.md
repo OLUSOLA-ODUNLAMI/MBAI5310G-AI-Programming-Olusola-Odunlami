@@ -1,12 +1,9 @@
 # MBAI 5310G – AI Programming
 
 ## Student Information
-Name: Olusola Odunlami
-
-Course: MBAI 5310G – AI Programming
-
-Term: Spring 2026
-
+Name: Olusola Odunlami  
+Course: MBAI 5310G – AI Programming  
+Term: Spring 2026  
 Instructor: Zahra Atf
 
 ## Repository Overview
