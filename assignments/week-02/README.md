@@ -5,20 +5,23 @@ This assignment builds an end-to-end machine learning pipeline to predict whethe
 
 The project includes:
 - Data loading and inspection
+- Description of the business problem
+- Identification and definition of the features and target variable
 - Data cleaning
 - Handling missing values
 - Handling duplicate rows
-- Feature selection
+- Handling categorical and numerical varaiables
 - Data preprocessing
 - Train/test split
-- Logistic Regression model training
+- Applying preprocessing
+- Training a simple baseline model (Logistic Regression model) 
 - Model evaluation
 
 ---
 
 ## Files in This Folder
 - week02_notebook.ipynb: Main Jupyter Notebook containing the complete machine learning pipeline
-- outputs/: Contains screenshots, charts, or model outputs if applicable
+- outputs/: model outputs
 - data_description.md: Description of the dataset and variables used
 
 ---
@@ -62,8 +65,6 @@ The dataset contains customer demographic information, banking activity, and eng
 - Train/Test Split
 - Logistic Regression
 - Accuracy evaluation
-- Classification report
-- Confusion matrix
 
 ---
 
