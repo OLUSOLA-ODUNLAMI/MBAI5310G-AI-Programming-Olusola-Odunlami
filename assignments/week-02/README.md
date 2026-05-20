@@ -65,6 +65,8 @@ The dataset contains customer demographic information, banking activity, and eng
 - Train/Test Split
 - Logistic Regression
 - Accuracy evaluation
+- Classification report
+- Confusion matrix
 
 ---
 
