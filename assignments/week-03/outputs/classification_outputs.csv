@@ -1,0 +1,71 @@
+Actual,Predicted,Probability_Not_Adopt_NewProduct,Probability_Adopt_NewProduct,Actual_Label,Predicted_Label,Decision_Explanation
+1,1,0.091,0.909,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.027,0.973,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.067,0.933,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.774,0.226,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.18,0.82,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.103,0.897,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.497,0.503,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.181,0.819,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.004,0.996,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.567,0.433,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.022,0.978,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,0,0.662,0.338,Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.016,0.984,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.651,0.349,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.015,0.985,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.062,0.938,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.054,0.946,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.381,0.619,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.968,0.032,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.452,0.548,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,1,0.394,0.606,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,1,0.488,0.512,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.056,0.944,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.294,0.706,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,1,0.263,0.737,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.074,0.926,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.064,0.936,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.126,0.874,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.384,0.616,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,0,0.683,0.317,Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.167,0.833,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,0,0.621,0.379,Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+0,1,0.478,0.522,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.02,0.98,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.033,0.967,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.671,0.329,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+0,0,0.663,0.337,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.136,0.864,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.175,0.825,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.013,0.987,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.869,0.131,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+0,1,0.366,0.634,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.017,0.983,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,1,0.149,0.851,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.917,0.083,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.347,0.653,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.064,0.936,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.639,0.361,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.17,0.83,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,1,0.259,0.741,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.014,0.986,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.039,0.961,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,0,0.595,0.405,Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+0,0,0.522,0.478,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.081,0.919,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.034,0.966,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,0,0.555,0.445,Not Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.033,0.967,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,0,0.79,0.21,Adopt the New Product,Not Adopt the New Product,Predicted Not Adopt the New Product because probability is below 0.50
+1,1,0.215,0.785,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.247,0.753,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.007,0.993,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.023,0.977,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.094,0.906,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+0,1,0.133,0.867,Not Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.051,0.949,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.071,0.929,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.021,0.979,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.221,0.779,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
+1,1,0.065,0.935,Adopt the New Product,Adopt the New Product,Predicted Adopt the New Product because probability is 0.50 or higher
