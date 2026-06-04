@@ -1,9 +1,9 @@
 
-Dataset Description
+# Dataset Description
 
-Dataset Name
+# Dataset Name
 
-StayEase Hotel Booking Dataset
+## StayEase Hotel Booking Dataset
 
 Purpose
 
