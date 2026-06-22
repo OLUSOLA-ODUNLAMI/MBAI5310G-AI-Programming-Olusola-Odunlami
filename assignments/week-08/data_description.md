@@ -47,5 +47,3 @@ The dataset required careful text preprocessing to prepare it for machine learni
 The dataset is relatively small and structured, which may lead to strong model performance that may not fully reflect real-world variability in patient feedback.
 
 
-* or align Week 6–7 data descriptions to match this exactly for consistency across your repo
-
